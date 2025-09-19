@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dans4you | Top Up Diamond Free Fire</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="https://files.catbox.moe/csjo8r.jpg" type="image/jpeg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c0c1e 0%, #1a1a2e 100%);
+            color: #e6e6e6;
+            min-height: 100vh;
+            padding-bottom: 40px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .logo {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(0, 247, 255, 0.7),
+                         0 0 20px rgba(0, 247, 255, 0.5),
+                         0 0 30px rgba(0, 247, 255, 0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #a0a0d0;
+            margin-bottom: 30px;
+        }
+        
+        .game-title {
+            font-size: 2.5rem;
+            color: #ff7700;
+            text-shadow: 0 0 10px rgba(255, 119, 0, 0.7);
+            margin: 20px 0;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .game-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff7700, transparent);
+        }
+        
+        .thumbnail {
+            max-width: 300px;
+            margin: 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(0, 247, 255, 0.3);
+        }
+        
+        .thumbnail img {
+            width: 100%;
+            display: block;
+        }
+        
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .package-card {
+            background: linear-gradient(145deg, #16162a, #1f1f3a);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 247, 255, 0.1);
+        }
+        
+        .package-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            z-index: -1;
+            background: linear-gradient(45deg, #00f7ff, #ff7700, #00f7ff);
+            background-size: 400% 400%;
+            animation: glowing 3s ease infinite;
+            border-radius: 12px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 247, 255, 0.2);
+        }
+        
+        .package-card:hover::before {
+            opacity: 1;
+        }
+        
+        .diamond-amount {
+            font-size: 1.8rem;
+            color: #00f7ff;
+            text-shadow: 0 0 8px rgba(0, 247, 255, 0.6);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .diamond-icon {
+            margin-right: 10px;
+            color: #00f7ff;
+        }
+        
+        .price {
+            font-size: 1.4rem;
+            color: #ff7700;
+            margin: 15px 0;
+            font-weight: 600;
+        }
+        
+        .buy-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #ff7700, #ff5500);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .buy-btn:hover {
+            background: linear-gradient(90deg, #ff5500, #ff3300);
+            box-shadow: 0 0 15px rgba(255, 119, 0, 0.5);
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 247, 255, 0.5), transparent);
+            margin: 15px 0;
+        }
+        
+        .payment-section {
+            margin-top: 50px;
+            padding: 30px;
+            background: linear-gradient(145deg, #16162a, #1f1f3a);
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 247, 255, 0.1);
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            color: #00f7ff;
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 0 0 8px rgba(0, 247, 255, 0.6);
+        }
+        
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .payment-method {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .payment-method:hover {
+            transform: translateY(-3px);
+        }
+        
+        .payment-logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin: 0 auto 10px;
+            border-radius: 10px;
+            background: white;
+            padding: 5px;
+        }
+        
+        .payment-name {
+            font-size: 1.1rem;
+            color: #ff7700;
+            margin-top: 10px;
+        }
+        
+        .contact-section {
+            margin-top: 50px;
+            text-align: center;
+        }
+        
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #25D366, #128C7E);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-btn.telegram {
+            background: linear-gradient(90deg, #0088cc, #005580);
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .contact-btn i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .confirmation-form {
+            background: linear-gradient(145deg, #16162a, #1f1f3a);
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 247, 255, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #00f7ff;
+            font-weight: 600;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 6px;
+            border: 1px solid rgba(0, 247, 255, 0.3);
+            background: rgba(0, 0, 0, 0.2);
+            color: white;
+            font-size: 1rem;
+        }
+        
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: #00f7ff;
+            box-shadow: 0 0 10px rgba(0, 247, 255, 0.3);
+        }
+        
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(90deg, #ff7700, #ff5500);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .submit-btn:hover {
+            background: linear-gradient(90deg, #ff5500, #ff3300);
+            box-shadow: 0 0 15px rgba(255, 119, 0, 0.5);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #a0a0d0;
+            font-size: 0.9rem;
+        }
+        
+        @keyframes glowing {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @media (max-width: 768px) {
+            .packages-container {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .logo {
+                font-size: 2.2rem;
+            }
+            
+            .game-title {
+                font-size: 2rem;
+            }
+            
+            .payment-methods {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Dans4you</div>
+            <div class="tagline">Top Up Game</div>
+            <h1 class="game-title">FREE FIRE</h1>
+            
+            <div class="thumbnail">
+                <img src="https://files.catbox.moe/csjo8r.jpg" alt="Free Fire Diamond Top Up">
+            </div>
+        </header>
+        
+        <main>
+            <div class="packages-container">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 5 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 1.000</div>
+                    <button class="buy-btn" data-diamond="5" data-price="1000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 12 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 2.000</div>
+                    <button class="buy-btn" data-diamond="12" data-price="2000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 30 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 5.000</div>
+                    <button class="buy-btn" data-diamond="30" data-price="5000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 4 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 70 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 10.000</div>
+                    <button class="buy-btn" data-diamond="70" data-price="10000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 5 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 100 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 15.000</div>
+                    <button class="buy-btn" data-diamond="100" data-price="15000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 6 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 150 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 20.000</div>
+                    <button class="buy-btn" data-diamond="150" data-price="20000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 7 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 180 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 25.000</div>
+                    <button class="buy-btn" data-diamond="180" data-price="25000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 8 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 260 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 35.000</div>
+                    <button class="buy-btn" data-diamond="260" data-price="35000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 9 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 300 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 40.000</div>
+                    <button class="buy-btn" data-diamond="300" data-price="40000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 10 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 375 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 50.000</div>
+                    <button class="buy-btn" data-diamond="375" data-price="50000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 11 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 420 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 55.000</div>
+                    <button class="buy-btn" data-diamond="420" data-price="55000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 12 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 520 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 65.000</div>
+                    <button class="buy-btn" data-diamond="520" data-price="65000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 13 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 645 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 85.000</div>
+                    <button class="buy-btn" data-diamond="645" data-price="85000">Beli Sekarang</button>
+                </div>
+                
+                <!-- Package 14 -->
+                <div class="package-card">
+                    <div class="diamond-amount"><i class="fas fa-gem diamond-icon"></i> 740 Diamond</div>
+                    <div class="divider"></div>
+                    <div class="price">Rp 100.000</div>
+                    <button class="buy-btn" data-diamond="740" data-price="100000">Beli Sekarang</button>
+                </div>
+            </div>
+            
+            <!-- Payment Section -->
+            <div class="payment-section">
+                <h2 class="section-title">Metode Pembayaran</h2>
+                
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <img src="https://files.catbox.moe/p7tbdp.jpg" alt="DANA" class="payment-logo">
+                        <div class="payment-name">DANA</div>
+                    </div>
+                    
+                    <div class="payment-method">
+                        <img src="https://files.catbox.moe/tfhch7.jpg" alt="Gopay" class="payment-logo">
+                        <div class="payment-name">Gopay</div>
+                    </div>
+                    
+                    <div class="payment-method">
+                        <img src="https://files.catbox.moe/rvpu8s.jpg" alt="Shopeepay" class="payment-logo">
+                        <div class="payment-name">Shopeepay</div>
+                    </div>
+                    
+                    <div class="payment-method">
+                        <img src="https://files.catbox.moe/nd5sy8.jpg" alt="Seabank" class="payment-logo">
+                        <div class="payment-name">Seabank</div>
+                    </div>
+                    
+                    <div class="payment-method">
+                        <img src="https://files.catbox.moe/vusjes.jpg" alt="QRIS" class="payment-logo">
+                        <div class="payment-name">QRIS</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Confirmation Form -->
+            <div class="confirmation-form">
+                <h2 class="section-title">Konfirmasi Top Up</h2>
+                
+                <form id="confirmationForm">
+                    <div class="form-group">
+                        <label for="game">Game</label>
+                        <input type="text" id="game" value="FREE FIRE" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="diamond">Jumlah Diamond</label>
+                        <input type="text" id="diamond" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="price">Harga</label>
+                        <input type="text" id="price" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="payment">Metode Pembayaran</label>
+                        <select id="payment" required>
+                            <option value="">Pilih Metode Pembayaran</option>
+                            <option value="DANA">DANA</option>
+                            <option value="Gopay">Gopay</option>
+                            <option value="Shopeepay">Shopeepay</option>
+                            <option value="Seabank">Seabank</option>
+                            <option value="QRIS">QRIS</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="playerId">ID Player</label>
+                        <input type="text" id="playerId" placeholder="Masukkan ID Player Free Fire" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nickname">Nickname</label>
+                        <input type="text" id="nickname" placeholder="Masukkan Nickname Free Fire" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Konfirmasi Pembayaran</button>
+                </form>
+            </div>
+            
+            <!-- Contact Section -->
+            <div class="contact-section">
+                <h2 class="section-title">Butuh Bantuan?</h2>
+                <p>Hubungi kami melalui:</p>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/6283850056945" class="contact-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    
+                    <a href="https://t.me/Dansforyu" class="contact-btn telegram" target="_blank">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </a>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2023 Dans4you | Top Up Game. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Function for buy buttons
+        document.querySelectorAll('.buy-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const diamondAmount = this.getAttribute('data-diamond');
+                const price = this.getAttribute('data-price');
+                
+                // Set values in the confirmation form
+                document.getElementById('diamond').value = diamondAmount + ' Diamond';
+                document.getElementById('price').value = 'Rp ' + parseInt(price).toLocaleString('id-ID');
+                
+                // Scroll to the confirmation form
+                document.getElementById('confirmationForm').scrollIntoView({ 
+                    behavior: 'smooth' 
+                });
+            });
+        });
+        
+        // Form submission
+        document.getElementById('confirmationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const game = document.getElementById('game').value;
+            const diamond = document.getElementById('diamond').value;
+            const price = document.getElementById('price').value;
+            const payment = document.getElementById('payment').value;
+            const playerId = document.getElementById('playerId').value;
+            const nickname = document.getElementById('nickname').value;
+            
+            if (!payment || !playerId || !nickname) {
+                alert('Harap lengkapi semua data yang diperlukan!');
+                return;
+            }
+            
+            // Prepare WhatsApp message
+            const message = `Halo, saya ingin konfirmasi pembelian:\n\nGame: ${game}\nDiamond: ${diamond}\nHarga: ${price}\nMetode Pembayaran: ${payment}\nID Player: ${playerId}\nNickname: ${nickname}`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(message);
+            
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/6283850056945?text=${encodedMessage}`, '_blank');
+            
+            // Reset form
+            this.reset();
+            document.getElementById('game').value = 'FREE FIRE';
+        });
+    </script>
+</body>
+</html>
